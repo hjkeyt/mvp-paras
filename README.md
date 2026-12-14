@@ -18,4 +18,4 @@ HTML, CSS, JavaScript (отдельные скрипты), localStorage, Vercel.
 Нужен Node.js: `npm start`, затем откройте адрес из терминала.
 
 ## Деплой
-Vercel → Add New → Project → выбрать репозиторий, Framework Preset: Other, без команды сборки.
+https://mvp-paras.vercel.app
